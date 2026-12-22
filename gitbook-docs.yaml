@@ -1,0 +1,18 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Steph Documentation
+  structure:
+    - type: section
+      key: section-1
+      title: Documentation
+      path: technical-notes
+      description: ""
+      default: true
+      children:
+        - type: space
+          key: space-1
+          title: Documentation
+          path: technical-notes
+          default: true
+          content:
+            directory: ./technical-notes
